@@ -1,0 +1,16 @@
+bm25s
+chromadb
+docling
+dspy
+instructor
+langgraph
+mcp
+ollama
+prompt_toolkit
+pydantic-ai
+pydantic-settings
+sentence-transformers
+torch
+trafilatura
+transformers
+sentencepiece # for "microsoft/deberta-v3-large"
